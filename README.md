@@ -18,3 +18,38 @@ View your app in AI Studio: https://ai.studio/apps/drive/1OEG42lacJZj6U9i7bybQjs
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## APK alma (Android)
+
+Bu proje web tabanlıdır. APK üretmek için Capacitor ile Android kabuğu eklenmiştir.
+
+### Gereksinimler
+- Node.js
+- Android Studio
+- JDK 17+
+- Android SDK (Android Studio içinden)
+
+### İlk kurulum
+1. Bağımlılıkları kur:
+   ```bash
+   npm install
+   ```
+2. Android projesini oluştur:
+   ```bash
+   npm run android:init
+   ```
+
+### APK build
+Aşağıdaki komut web uygulamasını build eder, Android ile senkronlar ve debug APK üretir:
+
+```bash
+npm run android:apk
+```
+
+Çıktı dosyası:
+`android/app/build/outputs/apk/debug/app-debug.apk`
+
+### Android Studio ile açmak için
+```bash
+npm run android:open
+```
